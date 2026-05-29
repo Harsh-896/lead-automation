@@ -1,4 +1,4 @@
-# Lead Automation System – Aviara Labs Assignment
+# Lead Automation System 
 
 AI-powered lead automation pipeline using FastAPI + n8n.
 
